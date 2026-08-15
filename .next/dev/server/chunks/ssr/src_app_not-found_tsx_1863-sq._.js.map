@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 4, "column": 0}, "map": {"version":3,"sources":["file:///F:/unwant/unwant_website/src/app/not-found.tsx"],"sourcesContent":["import React from 'react';\n\nexport default function NotFound() {\n  return (\n    <div className=\"min-h-screen bg-slate-50 flex flex-col items-center justify-center p-4\">\n      <h2 className=\"text-3xl font-extrabold text-slate-900 mb-2\">404 - Page Not Found</h2>\n      <p className=\"text-slate-600 mb-6 font-medium\">Could not find the requested page.</p>\n      <a\n        href=\"/\"\n        className=\"px-6 py-2.5 bg-violet-600 text-white font-semibold rounded-xl hover:bg-violet-700 transition-colors shadow-md\"\n      >\n        Return Home\n      </a>\n    </div>\n  );\n}\n"],"names":["NotFound","className","href"],"mappings":";;;;;;AAEe,SAASA;IACtB,qBACE,8OAAC;QAAIC,WAAU;;0BACb,8OAAC;gBAAGA,WAAU;0BAA8C;;;;;;0BAC5D,8OAAC;gBAAEA,WAAU;0BAAkC;;;;;;0BAC/C,8OAAC;gBACCC,MAAK;gBACLD,WAAU;0BACX;;;;;;;;;;;;AAKP"}}]
+}

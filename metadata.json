@@ -1,0 +1,6 @@
+{
+  "name": "Unwant - Smart Laundry. Simplified.",
+  "description": "Pay-and-use smart washing machine platform for co-living spaces, PGs, and college hostels. Connects users, property partners, and investors.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
